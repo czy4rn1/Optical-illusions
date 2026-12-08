@@ -69,10 +69,7 @@ public class Drag : MonoBehaviour
 
     Vector3 MouseWorld()
     {
-        Vector3 m = Input.mousePosition;
-        m.z = Mathf.Abs(transform.position.z - cam.transform.position.z);
-        Vector3 p = cam.ScreenToWorldPoint(m);
-        p.z = transform.position.z;
+        Vector3 p = cam.ScreenToWorldPoint(Input.mousePosition);
         return p;
     }
 }
