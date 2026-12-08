@@ -24099,7 +24099,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   points: 0
   maxPoints: 48
-  bestTime: 0
+  bestTime: 999999
   PB: 0
   finishedQuestions: 
 --- !u!4 &2092483625

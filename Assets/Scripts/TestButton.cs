@@ -6,6 +6,9 @@ public class TestButton : MyButton
     public override void ButtonFunction()
     {
         if (!notTest) SceneManager.LoadScene("TestWiedzy");
-        else SceneManager.LoadScene("TitleScene");
+        else {
+            GameState.state.finishedQuestions.Clear();
+            SceneManager.LoadScene("TitleScene");
+        }
     }
 }

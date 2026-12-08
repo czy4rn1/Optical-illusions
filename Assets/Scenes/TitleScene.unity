@@ -1062,7 +1062,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameState
   points: 0
   maxPoints: 48
-  bestTime: 0
+  bestTime: 999999
   PB: 0
   finishedQuestions: 
 --- !u!4 &658488201
