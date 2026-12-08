@@ -4835,7 +4835,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Prostok\u0105ty porusz\u0105 si\u0119 identycznie!\n\n\u0179r\xF3d\u0142em
     z\u0142udzenia jest spos\xF3b, w jaki ludzki uk\u0142ad wzrokowy interpretuje
-    kontrast mi\u0119dzy obiektem a t\u0142em. \n\nGdy \u017C\xF3\u0142ty prostok\u0105t
+    kontrast mi\u0119dzy obiektem a t\u0142em. Gdy \u017C\xF3\u0142ty prostok\u0105t
     znajduje si\u0119 na czarnym pasku (lub granatowy na bia\u0142ym) kraw\u0119dzie
     prostok\u0105ta s\u0105 wyra\u017Ane. M\xF3zg odbiera silny sygna\u0142 ruchu
     i ma wra\u017Cenie, \u017Ce obiekt porusza si\u0119 szybko.\n\nGdy \u017C\xF3\u0142ty
@@ -4845,8 +4845,13 @@ MonoBehaviour:
     ca\u0142kowite zatrzymanie si\u0119 obiektu.\n\nPoniewa\u017C pasy s\u0105 u\u0142o\u017Cone
     naprzemiennie, gdy jeden prostok\u0105t ma wysoki kontrast z t\u0142em, drugi
     ma niski. Tworzy to wra\u017Cenie \"stawiania krok\xF3w\", mimo \u017Ce oba obiekty
-    ca\u0142y czas znajduj\u0105 si\u0119 dok\u0142adnie w jednej linii pionowej.\n\nNaci\u015Bnij
-    F, by zmieni\u0107 t\u0142o!"
+    ca\u0142y czas znajduj\u0105 si\u0119 dok\u0142adnie w jednej linii pionowej.
+    Du\u017Ce znaczenie ma te\u017C d\u0142ugo\u015B\u0107 oraz pr\u0119dko\u015B\u0107
+    prostok\u0105t\xF3w. Przy innych warto\u015Bciach tych parametr\xF3w z\u0142udzenie
+    mo\u017Ce mie\u0107 inn\u0105 moc.\n\nNaci\u015Bnij F, by zmieni\u0107 t\u0142o!
+    Naci\u015Bnij (\u2190, \u2192) by zmniejszy\u0107 / zwi\u0119kszy\u0107 prostok\u0105ty.
+    Naci\u015Bnij (\u2191, \u2193), by je przyspieszy\u0107 / spowolni\u0107. R -
+    zresetuj parametry."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -4873,8 +4878,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 2.2
-  m_fontSizeBase: 2.2
+  m_fontSize: 2
+  m_fontSizeBase: 2
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -5123,7 +5128,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: c2399f425db2a724e9b5328add80f592, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.24527305
+      value: 0.25
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: c2399f425db2a724e9b5328add80f592, type: 3}
       propertyPath: m_LocalScale.y
@@ -30318,7 +30323,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: c2399f425db2a724e9b5328add80f592, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.24527305
+      value: 0.25
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: c2399f425db2a724e9b5328add80f592, type: 3}
       propertyPath: m_LocalScale.y
